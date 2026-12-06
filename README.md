@@ -3,7 +3,7 @@
 [![Check links](https://github.com/Ruslanvvv2/awesome-telegram-bots/actions/workflows/check-links.yml/badge.svg)](https://github.com/Ruslanvvv2/awesome-telegram-bots/actions/workflows/check-links.yml)
 [![Telegram](https://img.shields.io/badge/Telegram-bots-26A5E4?logo=telegram&logoColor=white)](https://telegram.org/)
 [![Python](https://img.shields.io/badge/Python-tools-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Stars](https://img.shields.io/github/stars/Ruslanvvv2/awesome-telegram-bots?style=social)](https://github.com/Ruslanvvv2/awesome-telegram-bots/stargazers)
+[![Stars](https://img.shields.io/github/stars/Ruslanvvv2/awesome-telegram-bots?style=social)](https://github.com/Ruslanvvv2/awesome-telegram-bots#readme)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated directory of useful Telegram bots, developer tools, Python libraries, tutorials, and automation resources.
@@ -45,7 +45,6 @@ Use official links and verify the account before interacting.
 | [Bots: An introduction for developers](https://core.telegram.org/bots) | Getting started with Telegram bots |
 | [Bot Features](https://core.telegram.org/bots/features) | Commands, menus, keyboards, and bot features |
 | [Telegram Mini Apps](https://core.telegram.org/bots/webapps) | Web applications inside Telegram |
-| [Telegram Web Apps documentation](https://core.telegram.org/bots/webapps) | Mini App setup and client integration |
 
 ## Python libraries
 
