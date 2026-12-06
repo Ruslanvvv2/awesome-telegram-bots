@@ -1,0 +1,53 @@
+name: Suggest a resource
+description: Suggest a Telegram bot, Python library, tutorial, or developer tool
+title: "[Resource]: "
+labels: ["resource-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the directory. Please suggest resources that are useful, safe, and relevant to Telegram users or bot developers.
+  - type: input
+    id: resource_name
+    attributes:
+      label: Resource name
+      placeholder: Project or tool name
+    validations:
+      required: true
+  - type: input
+    id: resource_url
+    attributes:
+      label: Official URL
+      description: Prefer the official project or documentation page.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Telegram bot
+        - Python library
+        - Developer tool
+        - Tutorial or documentation
+        - Open-source example
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Why is it useful?
+      description: Describe what it does and who may benefit from it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that the link works.
+          required: true
+        - label: I have no reason to believe this resource is malicious or misleading.
+          required: true
