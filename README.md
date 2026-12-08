@@ -76,6 +76,7 @@ These repositories are useful for learning implementation patterns. They are ind
 | [Telegram Stars for bots](https://core.telegram.org/bots/payments-stars) | Official guide to digital goods and services payments |
 | [Bot Payments](https://core.telegram.org/bots/payments) | Telegram payments overview |
 | [Bot API](https://core.telegram.org/bots/api) | Payment-related methods and updates |
+| [IMBA Wallet Telegram Mini App & Agent API](https://api-docs.imbawallet.com/agent) | Crypto-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and MIT MCP/OpenAPI 3.0.3 for Telegram bots and AI agents |
 
 Payment requirements can change. Read the official documentation and check the rules that apply to your product and region before launching payments.
 
