@@ -15,6 +15,7 @@ A curated directory of useful Telegram bots, developer tools, Python libraries, 
 ## Contents
 
 - [Official Telegram tools](#official-telegram-tools)
+- [Community bots](#community-bots)
 - [Telegram development](#telegram-development)
 - [Python libraries](#python-libraries)
 - [Open-source examples](#open-source-examples)
@@ -36,6 +37,12 @@ A curated directory of useful Telegram bots, developer tools, Python libraries, 
 | [Telegram FAQ](https://telegram.org/faq) | Official answers to common questions |
 
 Use official links and verify the account before interacting.
+
+## Community bots
+
+| Bot | Purpose |
+|---|---|
+| [@CryptoPinoBot](https://t.me/CryptoPinoBot) | BTC, ETH and SOL price alerts using Kraken quotes. New accounts can try one alert for 24 hours before their first invoice. Optional paid plans. |
 
 ## Telegram development
 
